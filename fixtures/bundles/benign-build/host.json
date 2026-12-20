@@ -1,0 +1,30 @@
+{
+  "hostname": "BUILD-01",
+  "role": "build-server",
+  "os": {
+    "product": "Windows Server 2022",
+    "build": "10.0.20348"
+  },
+  "iis": {
+    "version": "10.0"
+  },
+  "aspnet": {
+    "version": "4.8"
+  },
+  "exposure": "internal",
+  "criticality": "medium",
+  "expects_web": false,
+  "approved_accounts": [
+    "Administrator",
+    "builder"
+  ],
+  "app_roots": [],
+  "patches": [
+    {
+      "kb": "KB5072234",
+      "installed_at": "2026-12-11T02:14:00Z",
+      "rebooted_at": "2026-12-11T02:40:00Z"
+    }
+  ],
+  "collected_at": "2026-12-16T05:10:00Z"
+}

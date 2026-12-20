@@ -1,0 +1,2 @@
+{"command_line": "MSBuild.exe C:\\build\\portal.csproj", "id": 4688, "image": "C:\\Program Files\\Microsoft Visual Studio\\2022\\BuildTools\\MSBuild\\Current\\Bin\\MSBuild.exe", "parent_image": "C:\\Windows\\System32\\cmd.exe", "ts": "2026-12-14T09:00:00Z", "user": "CONTOSO\\builder"}
+{"id": 4688, "image": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\vbc.exe", "parent_image": "C:\\Program Files\\Microsoft Visual Studio\\2022\\BuildTools\\MSBuild\\Current\\Bin\\MSBuild.exe", "ts": "2026-12-14T09:01:00Z", "user": "CONTOSO\\builder"}

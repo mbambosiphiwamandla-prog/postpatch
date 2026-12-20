@@ -1,0 +1,3 @@
+{"command_line": "MSBuild.exe C:\\Users\\Public\\build.proj", "id": 4688, "image": "C:\\Program Files\\Microsoft Visual Studio\\2022\\BuildTools\\MSBuild\\Current\\Bin\\MSBuild.exe", "parent_image": "C:\\Windows\\System32\\cmd.exe", "ts": "2026-12-12T10:00:00Z", "user": "NT AUTHORITY\\SYSTEM"}
+{"id": 7045, "image": "C:\\Windows\\Temp\\wus.exe", "service": "WinUpdateSvc", "ts": "2026-12-12T10:14:00Z", "user": "NT AUTHORITY\\SYSTEM"}
+{"id": 4688, "image": "C:\\Windows\\Temp\\wus.exe", "parent_image": "C:\\Windows\\System32\\services.exe", "ts": "2026-12-12T10:15:00Z", "user": "NT AUTHORITY\\SYSTEM"}

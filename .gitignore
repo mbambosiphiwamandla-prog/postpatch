@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+report.json
+report.sarif
+report.html
+.DS_Store

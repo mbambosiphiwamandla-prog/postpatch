@@ -1,0 +1,46 @@
+{
+  "clean-baseline": {
+    "verdict": "CLEAN",
+    "priority": "P3",
+    "must_fire": [],
+    "must_not_fire": ["PP-SHELL-001", "PP-KEY-001", "PP-PROC-001", "PP-SECRET-001"]
+  },
+  "weaxor-57s": {
+    "verdict": "COMPROMISED",
+    "priority": "P0",
+    "must_fire": ["PP-SHELL-001", "PP-SHELL-005", "PP-CACHE-001", "PP-PROC-001", "PP-PROC-002",
+                  "PP-PROC-005", "PP-CORR-001", "PP-CORR-002", "PP-CORR-003", "PP-ACC-002",
+                  "PP-KEY-001", "PP-SECRET-001", "PP-TASK-001", "PP-SVC-001"],
+    "must_not_fire": ["PP-PROC-004"]
+  },
+  "msbuild-sorry": {
+    "verdict": "COMPROMISED",
+    "priority": "P1",
+    "must_fire": ["PP-PROC-004", "PP-PROC-007"],
+    "must_not_fire": ["PP-PROC-001", "PP-PROC-002", "PP-SHELL-001", "PP-CACHE-001"]
+  },
+  "webshell-survivor": {
+    "verdict": "COMPROMISED",
+    "priority": "P0",
+    "must_fire": ["PP-SHELL-001", "PP-SHELL-004", "PP-CORR-001", "PP-CORR-002", "PP-CACHE-002"],
+    "must_not_fire": ["PP-PROC-001", "PP-CORR-003"]
+  },
+  "hidden-admin": {
+    "verdict": "COMPROMISED",
+    "priority": "P1",
+    "must_fire": ["PP-PROC-006", "PP-PROC-005", "PP-ACC-002"],
+    "must_not_fire": ["PP-SHELL-001", "PP-CORR-003"]
+  },
+  "incomplete-bundle": {
+    "verdict": "INSUFFICIENT",
+    "priority": "P2",
+    "must_fire": [],
+    "must_not_fire": ["PP-SHELL-001", "PP-PROC-001"]
+  },
+  "benign-build": {
+    "verdict": "CLEAN",
+    "priority": "P3",
+    "must_fire": [],
+    "must_not_fire": ["PP-PROC-001", "PP-PROC-004", "PP-SHELL-001"]
+  }
+}

@@ -1,0 +1,16 @@
+[
+  {
+    "name": "Administrator",
+    "enabled": true,
+    "groups": [
+      "Administrators"
+    ]
+  },
+  {
+    "name": "builder",
+    "enabled": true,
+    "groups": [
+      "Users"
+    ]
+  }
+]

@@ -1,0 +1,7 @@
+{"id": 4688, "image": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\vbc.exe", "parent_image": "C:\\Windows\\System32\\inetsrv\\w3wp.exe", "ts": "2026-12-10T08:38:12Z", "user": "NT AUTHORITY\\SYSTEM"}
+{"id": 4688, "image": "C:\\Windows\\Microsoft.NET\\Framework64\\v4.0.30319\\cvtres.exe", "parent_image": "C:\\Windows\\System32\\inetsrv\\w3wp.exe", "ts": "2026-12-10T08:38:20Z", "user": "NT AUTHORITY\\SYSTEM"}
+{"id": 4688, "image": "C:\\Windows\\System32\\notepad.exe", "parent_image": "C:\\Windows\\System32\\inetsrv\\w3wp.exe", "ts": "2026-12-10T08:38:40Z", "user": "NT AUTHORITY\\SYSTEM"}
+{"id": 4688, "image": "C:\\Windows\\System32\\svchost.eJqZs.exe", "parent_image": "C:\\Windows\\System32\\notepad.exe", "ts": "2026-12-10T08:38:52Z", "user": "NT AUTHORITY\\SYSTEM"}
+{"channel": "Security", "id": 1102, "ts": "2026-12-10T08:39:10Z", "user": "NT AUTHORITY\\SYSTEM"}
+{"id": 7045, "image": "C:\\ProgramData\\WinIISHelper\\w.exe", "service": "WinIISHelper", "ts": "2026-12-10T08:41:00Z", "user": "NT AUTHORITY\\SYSTEM"}
+{"id": 4688, "image": "C:\\ProgramData\\WinIISHelper\\w.exe", "parent_image": "C:\\Windows\\System32\\services.exe", "ts": "2026-12-10T09:02:00Z", "user": "NT AUTHORITY\\SYSTEM"}

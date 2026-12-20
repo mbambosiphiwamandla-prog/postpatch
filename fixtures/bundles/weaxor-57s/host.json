@@ -1,0 +1,32 @@
+{
+  "hostname": "WEB-PRD-05",
+  "role": "iis-web",
+  "os": {
+    "product": "Windows Server 2022",
+    "build": "10.0.20348"
+  },
+  "iis": {
+    "version": "10.0"
+  },
+  "aspnet": {
+    "version": "4.8"
+  },
+  "exposure": "internet",
+  "criticality": "critical",
+  "expects_web": true,
+  "approved_accounts": [
+    "Administrator",
+    "DefaultAppPool"
+  ],
+  "app_roots": [
+    "Default Web Site"
+  ],
+  "patches": [
+    {
+      "kb": "KB5072234",
+      "installed_at": "2026-12-11T02:14:00Z",
+      "rebooted_at": "2026-12-11T02:40:00Z"
+    }
+  ],
+  "collected_at": "2026-12-16T05:10:00Z"
+}

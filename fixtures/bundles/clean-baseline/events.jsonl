@@ -1,0 +1,2 @@
+{"id": 4688, "image": "C:\\Windows\\System32\\inetsrv\\w3wp.exe", "parent_image": "C:\\Windows\\System32\\services.exe", "ts": "2026-12-12T06:00:00Z", "user": "IIS APPPOOL\\DefaultAppPool"}
+{"id": 4688, "image": "C:\\Windows\\System32\\svchost.exe", "parent_image": "C:\\Windows\\System32\\svchost.exe", "ts": "2026-12-13T06:00:00Z", "user": "NT AUTHORITY\\SYSTEM"}

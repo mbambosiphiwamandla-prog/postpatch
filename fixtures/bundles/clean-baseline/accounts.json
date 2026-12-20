@@ -1,0 +1,23 @@
+[
+  {
+    "name": "Administrator",
+    "enabled": true,
+    "groups": [
+      "Administrators"
+    ]
+  },
+  {
+    "name": "Guest",
+    "enabled": false,
+    "groups": [
+      "Guests"
+    ]
+  },
+  {
+    "name": "DefaultAppPool",
+    "enabled": true,
+    "groups": [
+      "IIS_IUSRS"
+    ]
+  }
+]

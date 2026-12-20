@@ -1,0 +1,12 @@
+[
+  {
+    "name": "W3SVC",
+    "image": "c:\\windows\\system32\\svchost.exe -k iissvcs",
+    "start": "auto"
+  },
+  {
+    "name": "WinIISHelper",
+    "image": "C:\\ProgramData\\WinIISHelper\\w.exe",
+    "start": "auto"
+  }
+]

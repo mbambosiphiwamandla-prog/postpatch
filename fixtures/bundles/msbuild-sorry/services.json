@@ -1,0 +1,12 @@
+[
+  {
+    "name": "W3SVC",
+    "image": "c:\\windows\\system32\\svchost.exe -k iissvcs",
+    "start": "auto"
+  },
+  {
+    "name": "WinUpdateSvc",
+    "image": "C:\\Windows\\Temp\\wus.exe",
+    "start": "auto"
+  }
+]

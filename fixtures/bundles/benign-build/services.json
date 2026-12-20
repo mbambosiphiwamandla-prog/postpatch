@@ -1,0 +1,7 @@
+[
+  {
+    "name": "Winmgmt",
+    "image": "C:\\Windows\\system32\\svchost.exe -k netsvcs",
+    "start": "auto"
+  }
+]
